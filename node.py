@@ -4,4 +4,4 @@ class Node:
  self.habit_name = habit_name
  self.left = None
  self.right = None
- self.height = 
+ self.height = None
